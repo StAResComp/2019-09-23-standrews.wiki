@@ -68,4 +68,5 @@ A couple of people had to leave early, so we probably missed out on a full set o
 - This last session was incredibly full. We didn't have much time to catch up if we needed support. We leads to additional delays
 - I thought the afternoon session on Python was also very clear and informative. I love the fact that the material is also available online. Thanks to all!
 - Good intro
+- Creating functions and debugging
 - Useful application to datasets.
