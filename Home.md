@@ -1,6 +1,6 @@
 Welcome to the 2019-09-23-standrews wiki!
 
-# Feedback from Monday morning (shell, @alex-konovalov)
+# Feedback from Monday morning (shell, @olexandr-konovalov)
 
 ## Green notes
 - basic commands to get around your computer
